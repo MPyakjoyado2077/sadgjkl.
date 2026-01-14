@@ -1,0 +1,17 @@
+﻿User user1 = new User();
+System.Console.WriteLine("Enter your first name : ");
+string a = Console.ReadLine();
+System.Console.WriteLine("Enter your last name : ");
+string b = Console.ReadLine();
+System.Console.WriteLine("Enter your username : ");
+string c = Console.ReadLine();
+System.Console.WriteLine("Enter your password : ");
+string d = Console.ReadLine();
+user1.FirstName = a;
+user1.LastName = b;
+user1.Login(c , d);
+System.Console.WriteLine();
+System.Console.WriteLine();
+System.Console.WriteLine(user1.GetFullInfo());
+user1.LogOut();
+System.Console.WriteLine(user1.GetFullInfo());

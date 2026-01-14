@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\bin\Debug\net9.0\Hometask.exe
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\bin\Debug\net9.0\Hometask.deps.json
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\bin\Debug\net9.0\Hometask.runtimeconfig.json
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\bin\Debug\net9.0\Hometask.dll
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\bin\Debug\net9.0\Hometask.pdb
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\obj\Debug\net9.0\Hometask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\obj\Debug\net9.0\Hometask.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\obj\Debug\net9.0\Hometask.AssemblyInfo.cs
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\obj\Debug\net9.0\Hometask.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\obj\Debug\net9.0\Hometask.dll
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\obj\Debug\net9.0\refint\Hometask.dll
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\obj\Debug\net9.0\Hometask.pdb
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\obj\Debug\net9.0\Hometask.genruntimeconfig.cache
+C:\Users\user\Desktop\c#Januar\day5classwork\Task1\obj\Debug\net9.0\ref\Hometask.dll
